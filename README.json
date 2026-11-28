@@ -21,7 +21,7 @@
                 "open_issues": 24,
                 "owner": "bmorcelli",
                 "repo": "Launcher",
-                "stars": 2422,
+                "stars": 2431,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -110,7 +110,7 @@
                 "id": 434342707,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T22:39:43Z",
+                "last_commit": "2026-11-28T20:37:04Z",
                 "open_issues": 3,
                 "owner": "beryllium-org",
                 "repo": "Micro",
@@ -194,7 +194,7 @@
                 "open_issues": 0,
                 "owner": "indecenti",
                 "repo": "NucleoOs",
-                "stars": 126,
+                "stars": 127,
                 "topics": [
                   "cardputer",
                   "cardputer-adv",
@@ -306,7 +306,7 @@
                 "open_issues": 204,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13258,
+                "stars": 13263,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -345,10 +345,10 @@
                 "language": "C++",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T00:55:34Z",
-                "open_issues": 288,
+                "open_issues": 291,
                 "owner": "BruceDevices",
                 "repo": "firmware",
-                "stars": 7436,
+                "stars": 7452,
                 "topics": [
                   "bruce",
                   "cardputer",
@@ -388,7 +388,7 @@
                 "open_issues": 35,
                 "owner": "geo-tp",
                 "repo": "ESP32-Bit-Pirate",
-                "stars": 6438,
+                "stars": 6443,
                 "topics": [
                   "arduino",
                   "bluetooth",
@@ -430,7 +430,7 @@
                 "open_issues": 18,
                 "owner": "7h30th3r0n3",
                 "repo": "Evil-M5Project",
-                "stars": 2964,
+                "stars": 2968,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -574,7 +574,7 @@
                 "open_issues": 16,
                 "owner": "geo-tp",
                 "repo": "Cardputer-Game-Station-Emulators",
-                "stars": 266,
+                "stars": 267,
                 "topics": [
                   "atari",
                   "cardputer",
@@ -745,7 +745,7 @@
                 "open_issues": 0,
                 "owner": "genkigenki",
                 "repo": "hotspot-arcade-cardputer",
-                "stars": 17,
+                "stars": 18,
                 "topics": [
                   "airplane-mode",
                   "captive-portal",
@@ -938,7 +938,7 @@
                 "open_issues": 2,
                 "owner": "geo-tp",
                 "repo": "Ultimate-Remote",
-                "stars": 241,
+                "stars": 242,
                 "topics": [
                   "arm64",
                   "cardputer",
@@ -1092,7 +1092,7 @@
                 "open_issues": 3,
                 "owner": "nishad2m8",
                 "repo": "PDAputer",
-                "stars": 66,
+                "stars": 67,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -1181,7 +1181,7 @@
                 "open_issues": 5,
                 "owner": "ryu10",
                 "repo": "M5CardForth",
-                "stars": 47,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -1562,7 +1562,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:44:33.660Z",
+    "last_updated": "2026-11-28T22:14:25.525Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome M5Stack Cardputer",
@@ -1571,10 +1571,10 @@
       "language": null,
       "license": "GPL-3.0",
       "last_commit": "2026-11-18T16:14:15Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "terremoth",
       "repo": "awesome-m5stack-cardputer",
-      "stars": 810,
+      "stars": 812,
       "topics": [
         "awesome",
         "awesome-list",
