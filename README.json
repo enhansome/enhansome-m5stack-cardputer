@@ -17,11 +17,11 @@
                 "id": 755727720,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-29T11:59:28Z",
-                "open_issues": 25,
+                "last_commit": "2026-11-30T23:48:10Z",
+                "open_issues": 21,
                 "owner": "bmorcelli",
                 "repo": "Launcher",
-                "stars": 2440,
+                "stars": 2448,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -194,7 +194,7 @@
                 "open_issues": 0,
                 "owner": "indecenti",
                 "repo": "NucleoOs",
-                "stars": 128,
+                "stars": 131,
                 "topics": [
                   "cardputer",
                   "cardputer-adv",
@@ -303,10 +303,10 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-21T03:13:40Z",
-                "open_issues": 205,
+                "open_issues": 204,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13278,
+                "stars": 13295,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -345,10 +345,10 @@
                 "language": "C++",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T00:55:34Z",
-                "open_issues": 293,
+                "open_issues": 284,
                 "owner": "BruceDevices",
                 "repo": "firmware",
-                "stars": 7465,
+                "stars": 7485,
                 "topics": [
                   "bruce",
                   "cardputer",
@@ -388,7 +388,7 @@
                 "open_issues": 35,
                 "owner": "geo-tp",
                 "repo": "ESP32-Bit-Pirate",
-                "stars": 6451,
+                "stars": 6464,
                 "topics": [
                   "arduino",
                   "bluetooth",
@@ -427,10 +427,10 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-23T16:40:21Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "7h30th3r0n3",
                 "repo": "Evil-M5Project",
-                "stars": 2971,
+                "stars": 2975,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -451,7 +451,7 @@
                 "open_issues": 9,
                 "owner": "n0xa",
                 "repo": "m5stick-nemo",
-                "stars": 1336,
+                "stars": 1338,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -472,7 +472,7 @@
                 "open_issues": 39,
                 "owner": "0ct0sec",
                 "repo": "M5PORKCHOP",
-                "stars": 985,
+                "stars": 988,
                 "topics": [
                   "cybersecurity-awareness",
                   "cybersecurity-education",
@@ -1562,7 +1562,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:16:03.650Z",
+    "last_updated": "2026-12-01T06:07:57.959Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome M5Stack Cardputer",
@@ -1574,7 +1574,7 @@
       "open_issues": 3,
       "owner": "terremoth",
       "repo": "awesome-m5stack-cardputer",
-      "stars": 812,
+      "stars": 813,
       "topics": [
         "awesome",
         "awesome-list",
