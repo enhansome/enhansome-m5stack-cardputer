@@ -72,28 +72,28 @@ These builtin apps can be found at: <https://github.com/m5stack/M5Cardputer-User
 
 ### Launchers
 
-* [M5 Launcher](https://github.com/bmorcelli/Launcher) ⭐ 2,448 | 🐛 21 | 🌐 C++ | 📅 2026-11-30 - App launcher for M5StickC, M5StickC Plus, M5StickC Plus 2 and M5Cardputer
+* [M5 Launcher](https://github.com/bmorcelli/Launcher) ⭐ 2,452 | 🐛 22 | 🌐 C++ | 📅 2026-12-01 - App launcher for M5StickC, M5StickC Plus, M5StickC Plus 2 and M5Cardputer
   * [250+ prebuilt binaries](https://bmorcelli.github.io/Launcher/catalog.html)
   * [Laucher website](https://bmorcelli.github.io/Launcher/)
 * [MicroHydra Launcher](https://github.com/echo-lalia/MicroHydra) ⭐ 331 | 🐛 20 | 🌐 Python | 📅 2026-10-31
   * [MicroHydra Apps](https://github.com/echo-lalia/MicroHydra-Apps) ⭐ 86 | 🐛 3 | 🌐 Python | 📅 2026-09-09
   * [HydraMenu app](https://github.com/Gabriel-F-Sousa/HydraMenu) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2024-04-01
   * [PicoChat Client](https://github.com/PixelDud/CardPuter-PicoChat) To use with MicroHydra
-* [BerylliumOS](https://github.com/beryllium-org/OS) ⭐ 331 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Another Micro OS for Cardputer
+* [BerylliumOS](https://github.com/beryllium-org/OS) ⭐ 331 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - Another Micro OS for Cardputer
 * [PyDOS + PyBASIC](https://github.com/RetiredWizard/PyDOS) ⭐ 186 | 🐛 0 | 🌐 Python | 📅 2026-02-05
-* [NucleoOS](https://github.com/indecenti/NucleoOs) ⭐ 131 | 🐛 0 | 🌐 C | 📅 2026-11-23 - Full OS for Cardputer and Cardputer ADV (one image): native launcher with 50+ apps and games, a web desktop served to your browser, an offline AI assistant and Game Boy / Game Gear emulators. Installs from the browser or M5Launcher
+* [NucleoOS](https://github.com/indecenti/NucleoOs) ⭐ 131 | 🐛 1 | 🌐 C | 📅 2026-11-23 - Full OS for Cardputer and Cardputer ADV (one image): native launcher with 50+ apps and games, a web desktop served to your browser, an offline AI assistant and Game Boy / Game Gear emulators. Installs from the browser or M5Launcher
 * [Simple App Launcher for Cardputer](https://github.com/shikarunochi/CardputerSimpleLaucher) ⭐ 62 | 🐛 0 | 🌐 C++ | 📅 2023-11-06
 * [HydraOS](https://github.com/WauHundeland/HydraOS) ⭐ 27 | 🐛 0 | 🌐 C | 📅 2024-07-22 - Micro OS for Cardputer
 * [Saitama](https://github.com/868meshbot/Saitama/) ⭐ 19 | 🐛 0 | 🌐 C++ | 📅 2026-11-17 - Fully offgrid meshcore messenger t-deck for Cardputer ADV
 
 ### Cybersecurity Related
 
-* [Cardputer Marauder ESP32](https://github.com/justcallmekoko/ESP32Marauder) ⭐ 13,295 | 🐛 204 | 🌐 C++ | 📅 2026-11-21
-* [Bruce](https://github.com/pr3y/Bruce) ⭐ 7,485 | 🐛 284 | 🌐 C++ | 📅 2026-11-27
-* [ESP32 Bus Pirate](https://github.com/geo-tp/ESP32-Bus-Pirate) ⭐ 6,464 | 🐛 35 | 🌐 C++ | 📅 2026-11-29
-* [Evil-M5Project](https://github.com/7h30th3r0n3/Evil-M5Project) ⭐ 2,975 | 🐛 19 | 🌐 C++ | 📅 2026-11-23
-* [M5 Stick NEMO](https://github.com/n0xa/m5stick-nemo) ⭐ 1,338 | 🐛 9 | 🌐 C | 📅 2026-07-15 - Hacking tools for cardputer
-* [M5PORKCHOP](https://github.com/0ct0sec/M5PORKCHOP) ⭐ 988 | 🐛 39 | 🌐 C++ | 📅 2026-10-06
+* [Cardputer Marauder ESP32](https://github.com/justcallmekoko/ESP32Marauder) ⭐ 13,308 | 🐛 203 | 🌐 C++ | 📅 2026-12-02
+* [Bruce](https://github.com/pr3y/Bruce) ⭐ 7,502 | 🐛 287 | 🌐 C++ | 📅 2026-11-27
+* [ESP32 Bus Pirate](https://github.com/geo-tp/ESP32-Bus-Pirate) ⭐ 6,467 | 🐛 32 | 🌐 C++ | 📅 2026-12-01
+* [Evil-M5Project](https://github.com/7h30th3r0n3/Evil-M5Project) ⭐ 2,979 | 🐛 19 | 🌐 C++ | 📅 2026-12-02
+* [M5 Stick NEMO](https://github.com/n0xa/m5stick-nemo) ⭐ 1,340 | 🐛 9 | 🌐 C | 📅 2026-07-15 - Hacking tools for cardputer
+* [M5PORKCHOP](https://github.com/0ct0sec/M5PORKCHOP) ⭐ 989 | 🐛 39 | 🌐 C++ | 📅 2026-10-06
 * [BadCard](https://github.com/VoidNoi/BadCard) ⭐ 159 | 🐛 3 | 🌐 C++ | 📅 2025-03-30 - BadUSB for Cardputer with DuckyScript support and customizable payloads
 * [Palnagotchi](https://github.com/viniciusbo/m5-palnagotchi) ⭐ 82 | 🐛 3 | 🌐 C++ | 📅 2026-01-28
 * [433Mhz sniffer](https://github.com/bmorcelli/io433) ⭐ 51 | 🐛 0 | 🌐 C++ | 📅 2024-11-07
@@ -105,7 +105,7 @@ These builtin apps can be found at: <https://github.com/m5stack/M5Cardputer-User
 * [Gameboy Emulator Port of Peanut-GB by matthew-5pl](https://github.com/matthew-5pl/gb_cardputer) ⚠️ Archived | [By yonxji](https://github.com/yongxji/cardputer-gameboy-emu) | [By Mr-Paul](https://github.com/Mr-PauI/Gameboy-Enhanced-Firmware-m5stack-cardputer-) ⭐ 94 | 🐛 2 | 🌐 C | 📅 2026-11-26 | By geo-tp (see next on the list)
 * [Math Game](https://github.com/seanbutler/M5CardputerMathGame) ⭐ 36 | 🐛 0 | 🌐 C++ | 📅 2024-03-24
 * [Tamaputer Tamagotchi P1 Emulator](https://github.com/mindovermiles262/tamaputer) ⭐ 30 | 🐛 1 | 🌐 C++ | 📅 2026-08-29
-* [Cave-Mine](https://github.com/question-and-answer/cave-mine-cardputer-alpha1) ⭐ 25 | 🐛 0 | 🌐 C++ | 📅 2026-03-18
+* [Cave-Mine](https://github.com/question-and-answer/cave-mine-cardputer-alpha1) ⭐ 26 | 🐛 0 | 🌐 C++ | 📅 2026-03-18
 * [Hotspot Arcade](https://github.com/genkigenki/hotspot-arcade-cardputer) ⭐ 18 | 🐛 0 | 🌐 C | 📅 2026-09-04 - Several offline party games your guests play from their phones
 * [Anarch Game port from ESPBoy](https://github.com/TheBricktop/Anarch-Cardputer) ⭐ 15 | 🐛 0 | 🌐 C | 📅 2026-11-18
 * [Sun Rider Game](https://github.com/Treblewolf/M5Cardputer-Sun-Rider) ⭐ 13 | 🐛 0 | 🌐 C++ | 📅 2025-04-17
@@ -117,10 +117,10 @@ These builtin apps can be found at: <https://github.com/m5stack/M5Cardputer-User
 
 ### Misc.
 
-* [Universal remote control](https://github.com/geo-tp/Ultimate-Remote) ⭐ 246 | 🐛 2 | 🌐 C++ | 📅 2026-10-30
+* [Universal remote control](https://github.com/geo-tp/Ultimate-Remote) ⭐ 247 | 🐛 2 | 🌐 C++ | 📅 2026-10-30
 * [Cardputer WebRadio](https://github.com/cyberwisk/M5Cardputer_WebRadio) ⭐ 137 | 🐛 1 | 🌐 C++ | 📅 2026-08-15
 * [Lora Chat App](https://github.com/nonik0/CardputerLoRaChat) ⭐ 127 | 🐛 2 | 🌐 C++ | 📅 2024-12-03
-* [MiniAcid](https://github.com/urtubia/miniacid) ⭐ 119 | 🐛 13 | 🌐 C++ | 📅 2026-02-10
+* [MiniAcid](https://github.com/urtubia/miniacid) ⭐ 120 | 🐛 13 | 🌐 C++ | 📅 2026-02-10
   * [Demo site](https://miniacid.mrbook.org)
 * [Audio Stream Server](https://github.com/geo-tp/M5Cardputer-Audio-Stream-Server) ⭐ 115 | 🐛 4 | 🌐 C | 📅 2025-08-12
 * [Rust firmware hal and examples](https://github.com/Kezii/Rust-M5Stack-Cardputer) ⭐ 73 | 🐛 0 | 🌐 Rust | 📅 2024-03-27
@@ -145,7 +145,9 @@ These builtin apps can be found at: <https://github.com/m5stack/M5Cardputer-User
 * [VGM Player for Cardputer](https://github.com/Layer812/vgmPC) ⚠️ Archived
 * [Cardputer Code Space OS](https://github.com/XxYouDeaDPunKxX/Cardputer-CodeSpace-Os) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-11-13 - Cardputer ADV remote desktop client for a real desktop Linux environment hosted on GitHub Codespaces. Uses an external 2.8" touch TFT for the desktop and the built-in screen for controls. Work in progress.
 * [Cardputer ADV + WeAct USB Display](https://github.com/XxYouDeaDPunKxX/cardputer-adv-weact-usb-display) ⭐ 1 | 🐛 0 | 🌐 C++ | 📅 2026-11-13 - Arduino library, demo and ready-to-flash firmware for controlling a WeAct FS V1 USB-C 0.96" display, including rotation, brightness control and motion-reactive RGB565 animations.
+* [PocketPedia](https://github.com/Reytian/pocketpedia) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Offline English Wikipedia for Cardputer ADV: all 7.25 million articles on a microSD card, with title search, short AI-written summaries, Today in history and Surprise me
+  * [Prebuilt database (10.8 GB)](https://huggingface.co/datasets/Reytian/pocketpedia-enwiki-20261101)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

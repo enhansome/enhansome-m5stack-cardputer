@@ -17,11 +17,11 @@
                 "id": 755727720,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T23:48:10Z",
-                "open_issues": 21,
+                "last_commit": "2026-12-01T19:38:15Z",
+                "open_issues": 22,
                 "owner": "bmorcelli",
                 "repo": "Launcher",
-                "stars": 2448,
+                "stars": 2452,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -110,7 +110,7 @@
                 "id": 434342707,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T20:37:04Z",
+                "last_commit": "2026-12-02T07:58:29Z",
                 "open_issues": 3,
                 "owner": "beryllium-org",
                 "repo": "Micro",
@@ -191,7 +191,7 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T12:43:01Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "indecenti",
                 "repo": "NucleoOs",
                 "stars": 131,
@@ -302,11 +302,11 @@
                 "id": 208325027,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-11-21T03:13:40Z",
-                "open_issues": 204,
+                "last_commit": "2026-12-02T03:16:01Z",
+                "open_issues": 203,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13295,
+                "stars": 13308,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -345,10 +345,10 @@
                 "language": "C++",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T00:55:34Z",
-                "open_issues": 284,
+                "open_issues": 287,
                 "owner": "BruceDevices",
                 "repo": "firmware",
-                "stars": 7485,
+                "stars": 7502,
                 "topics": [
                   "bruce",
                   "cardputer",
@@ -384,11 +384,11 @@
                 "id": 1014515436,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-29T09:42:22Z",
-                "open_issues": 35,
+                "last_commit": "2026-12-01T21:06:34Z",
+                "open_issues": 32,
                 "owner": "geo-tp",
                 "repo": "ESP32-Bit-Pirate",
-                "stars": 6464,
+                "stars": 6467,
                 "topics": [
                   "arduino",
                   "bluetooth",
@@ -426,11 +426,11 @@
                 "id": 734739273,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-11-23T16:40:21Z",
+                "last_commit": "2026-12-02T07:33:28Z",
                 "open_issues": 19,
                 "owner": "7h30th3r0n3",
                 "repo": "Evil-M5Project",
-                "stars": 2975,
+                "stars": 2979,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -451,7 +451,7 @@
                 "open_issues": 9,
                 "owner": "n0xa",
                 "repo": "m5stick-nemo",
-                "stars": 1338,
+                "stars": 1340,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -472,7 +472,7 @@
                 "open_issues": 39,
                 "owner": "0ct0sec",
                 "repo": "M5PORKCHOP",
-                "stars": 988,
+                "stars": 989,
                 "topics": [
                   "cybersecurity-awareness",
                   "cybersecurity-education",
@@ -724,7 +724,7 @@
                 "open_issues": 0,
                 "owner": "question-and-answer",
                 "repo": "cave-mine-cardputer-alpha1",
-                "stars": 25,
+                "stars": 26,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -938,7 +938,7 @@
                 "open_issues": 2,
                 "owner": "geo-tp",
                 "repo": "Ultimate-Remote",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "arm64",
                   "cardputer",
@@ -1021,7 +1021,7 @@
                 "open_issues": 13,
                 "owner": "urtubia",
                 "repo": "miniacid",
-                "stars": 119,
+                "stars": 120,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:43.610Z"
@@ -1551,6 +1551,36 @@
                 ]
               },
               "first_seen": "2026-11-18T22:42:02.567Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PocketPedia",
+              "description": "Offline English Wikipedia for Cardputer ADV: all 7.25 million articles on a microSD card, with title search, short AI-written summaries, Today in history and Surprise me",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Offline English Wikipedia for the M5Stack Cardputer ADV: 7.25 million articles on a microSD card, with AI-written summaries, Today in history and Surprise me",
+                "homepage": "https://formelocale.studio/PocketPedia/",
+                "id": 1474526588,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-28T03:39:24Z",
+                "open_issues": 0,
+                "owner": "Reytian",
+                "repo": "pocketpedia",
+                "stars": 0,
+                "topics": [
+                  "arduino",
+                  "cardputer",
+                  "cardputer-adv",
+                  "esp32-s3",
+                  "m5stack",
+                  "offline",
+                  "platformio",
+                  "wikipedia"
+                ]
+              },
+              "first_seen": "2026-12-02T13:16:27.546Z"
             }
           ],
           "description": null,
@@ -1562,7 +1592,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:07:57.959Z",
+    "last_updated": "2026-12-02T13:16:27.546Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome M5Stack Cardputer",
@@ -1570,11 +1600,11 @@
       "id": 742558696,
       "language": null,
       "license": "GPL-3.0",
-      "last_commit": "2026-11-18T16:14:15Z",
-      "open_issues": 3,
+      "last_commit": "2026-12-01T20:03:34Z",
+      "open_issues": 1,
       "owner": "terremoth",
       "repo": "awesome-m5stack-cardputer",
-      "stars": 813,
+      "stars": 815,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1585,7 +1615,7 @@
         "m5stack-cardputer"
       ]
     },
-    "original_repository_sha": "cf1a08ec544f2d99e9f4b9d3437cafff7ca53cd5",
+    "original_repository_sha": "296cd128340f00c2a0e46a2918f7873f498055b4",
     "enhanced_repository": "enhansome/enhansome-m5stack-cardputer",
     "enhanced_repository_description": null,
     "title": "Awesome M5Stack Cardputer with stars"
